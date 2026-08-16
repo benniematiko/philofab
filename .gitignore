@@ -1,0 +1,15 @@
+# Ignore dependency folders globally
+**/node_modules/
+
+# Ignore environment secret files globally
+**/.env
+**/.env.local
+**/.env.development
+**/.env.production
+
+# Ignore production builds
+**/dist/
+**/build/
+
+# Ignore log files
+**/*.log
