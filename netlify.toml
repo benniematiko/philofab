@@ -1,0 +1,11 @@
+[build]
+  # Tell Netlify to go directly into the client folder to build
+  base = "client"
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  # Fixes the React Router 404 page refresh issue
+  from = "/*"
+  to = "/index.html"
+  status = 200
